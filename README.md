@@ -44,15 +44,6 @@ Cloud migration strategies · implementing Wazuh and SIEM platforms · strengthe
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=umaaarfaaarooq&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umaaarfaaarooq&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
----
-
 ### 📫 Connect with me
 
 <p align="left">
