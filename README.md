@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Muhammad Umar Farooq 👋</h1>
 
-<h3 align="center">Senior IT Security &amp; Cloud Engineer @ Techretic · 7+ years securing infrastructure and cloud</h3>
+<h3 align="center">Founder &amp; Principal Consultant @ Techretic · Security &amp; Cloud · 7+ years securing infrastructure and cloud</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Cloud%20Security-2563eb?style=flat-square" alt="Cloud Security" />
@@ -13,7 +13,7 @@
 
 ### 🛡️ About me
 
-I'm a results-driven security and cloud engineer who fortifies infrastructure and runs secure cloud environments. I work at the intersection of **cloud-native security, zero-trust architecture, advanced threat detection, and compliance** — turning frameworks like SOC 2 and ISO 27001 into controls that actually hold up.
+I'm a results-driven security and cloud consultant who fortifies infrastructure and runs secure cloud environments. I work at the intersection of **cloud-native security, zero-trust architecture, advanced threat detection, and compliance** — turning frameworks like SOC 2 and ISO 27001 into controls that actually hold up.
 
 - 🔐 I design and harden secure cloud environments
 - 🧭 I build zero-trust architectures and detection pipelines
