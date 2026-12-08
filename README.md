@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Muhammad Umar Farooq 👋</h1>
 
-<h3 align="center">Founder &amp; Principal Consultant @ Techretic · Security &amp; Cloud · 7+ years securing infrastructure and cloud</h3>
+<h3 align="center">Founder &amp; Principal Consultant @ Techretic · Security &amp; Cloud · 10+ years securing infrastructure and cloud</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Cloud%20Security-2563eb?style=flat-square" alt="Cloud Security" />
@@ -56,7 +56,8 @@ Cloud migration strategies · implementing Wazuh and SIEM platforms · strengthe
 ### 📫 Connect with me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/muf"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://techretic.com"><img src="https://img.shields.io/badge/Website-techretic.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/muf9t4"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:umar@techretic.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
